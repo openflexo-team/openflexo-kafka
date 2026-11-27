@@ -30,3 +30,16 @@ Status legend: `TODO` · `IN PROGRESS` · `BLOCKED` · `DONE` · `DEFERRED`.
 `false`.
 
 **Verified (2026-11-16).** ECJ compiles kafka-ta (no test module).
+
+## Tests
+
+### KAFKA-F-2 — Test the adapter, or keep it as a proof of concept  ·  `TODO`
+
+**GitHub:** [openflexo-team/openflexo-kafka#6](https://github.com/openflexo-team/openflexo-kafka/issues/6)
+
+**Problem.** The adapter has no `kafka-ta-test` nor `kafka-ta-test-rc` module: its only test checks the client properties. Sending
+records, and starting and stopping consumers, are tested by nothing.
+
+**Options.** Add the two modules and `AutomatedTests` scripts against an embedded broker started by the runner (a broker in the
+test JVM, never a remote one), or keep the status POC. Comes from T-KAFKA-1 of the former `TA-BACKLOG.md` of
+openflexo-technology-adapters.
